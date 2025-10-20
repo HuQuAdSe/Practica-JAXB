@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Libreria>
+    <Libros>
+        <Libro>
+            <autor>Cervantes</autor>
+            <titulo>Quijote</titulo>
+            <editorial>El barco de Vapor</editorial>
+            <precio>120</precio>
+            <isbn>1234</isbn>
+        </Libro>
+        <Libro>
+            <autor>Fernando Rojas</autor>
+            <titulo>La celestina</titulo>
+            <editorial>Anaya</editorial>
+            <precio>130</precio>
+            <isbn>1235</isbn>
+        </Libro>
+    </Libros>
+    <lugar>Getafe</lugar>
+    <nombre>Las hojas</nombre>
+</Libreria>
